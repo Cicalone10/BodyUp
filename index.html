@@ -1,14 +1,12 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090909">
-
 <title>BODYUP</title>
 
 <style>
-
 *{
   box-sizing:border-box;
   margin:0;
@@ -16,16 +14,38 @@
 }
 
 body{
-  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Arial,sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",
+  "SF Pro Text",Arial,sans-serif;
   background:#090909;
-  color:white;
+  color:#fff;
   min-height:100vh;
 }
 
+button,input,select{
+  font:inherit;
+}
+
+button{
+  cursor:pointer;
+}
+
 .app{
-  max-width:600px;
+  width:100%;
+  max-width:620px;
   margin:auto;
-  padding:20px 16px 100px;
+  padding:18px 16px 105px;
+}
+
+/* LOGO */
+
+.logo{
+  font-size:28px;
+  font-weight:950;
+  letter-spacing:-2px;
+}
+
+.logo span{
+  color:#b7ff3c;
 }
 
 /* HEADER */
@@ -34,22 +54,12 @@ body{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  padding:10px 0 25px;
-}
-
-.logo{
-  font-size:27px;
-  font-weight:900;
-  letter-spacing:-2px;
-}
-
-.logo span{
-  color:#b7ff3c;
+  padding:8px 0 25px;
 }
 
 .avatar{
-  width:44px;
-  height:44px;
+  width:43px;
+  height:43px;
   border-radius:50%;
   background:#b7ff3c;
   color:#090909;
@@ -69,36 +79,35 @@ body{
   display:block;
 }
 
-/* HOME */
-
-.hero{
-  padding:35px 0 30px;
-}
+/* TYPOGRAPHY */
 
 .eyebrow{
   color:#b7ff3c;
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:1px;
-  margin-bottom:15px;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:1.5px;
+  margin-bottom:13px;
 }
 
-h1{
-  font-size:48px;
+.title{
+  font-size:43px;
   line-height:.95;
   letter-spacing:-3px;
+  font-weight:950;
 }
 
-h1 span{
+.title span{
   color:#b7ff3c;
 }
 
 .subtitle{
-  color:#888;
+  color:#858585;
   line-height:1.5;
-  margin-top:18px;
-  font-size:16px;
+  font-size:15px;
+  margin-top:16px;
 }
+
+/* BUTTONS */
 
 .primary{
   width:100%;
@@ -107,28 +116,48 @@ h1 span{
   color:#090909;
   padding:17px;
   border-radius:15px;
-  font-size:16px;
+  font-size:15px;
   font-weight:900;
-  margin-top:25px;
+  margin-top:22px;
 }
+
+.secondary{
+  width:100%;
+  border:1px solid #303030;
+  background:#171717;
+  color:#fff;
+  padding:16px;
+  border-radius:15px;
+  font-size:15px;
+  font-weight:800;
+  margin-top:11px;
+}
+
+.primary:active,
+.secondary:active{
+  transform:scale(.98);
+}
+
+/* CARDS */
 
 .card{
   background:#141414;
   border:1px solid #292929;
-  border-radius:22px;
+  border-radius:21px;
   padding:20px;
-  margin-top:15px;
+  margin-top:14px;
 }
 
-.card-title{
+.card-label{
   color:#777;
-  font-size:11px;
+  font-size:10px;
   text-transform:uppercase;
-  letter-spacing:1px;
+  letter-spacing:1.2px;
+  font-weight:800;
 }
 
 .card-value{
-  font-size:32px;
+  font-size:30px;
   font-weight:900;
   margin-top:6px;
 }
@@ -137,20 +166,115 @@ h1 span{
   color:#777;
 }
 
+/* ONBOARDING */
+
+.progress-top{
+  display:flex;
+  justify-content:space-between;
+  color:#777;
+  font-size:12px;
+  margin-bottom:10px;
+}
+
+.onboarding-progress{
+  height:6px;
+  background:#252525;
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:35px;
+}
+
+.onboarding-fill{
+  height:100%;
+  width:20%;
+  background:#b7ff3c;
+  transition:.25s;
+}
+
+.question{
+  font-size:32px;
+  font-weight:900;
+  line-height:1;
+  letter-spacing:-1.8px;
+}
+
+.question-sub{
+  color:#777;
+  margin-top:10px;
+  line-height:1.45;
+}
+
+.form{
+  margin-top:28px;
+}
+
+.input{
+  width:100%;
+  background:#151515;
+  border:1px solid #303030;
+  color:#fff;
+  padding:17px;
+  border-radius:14px;
+  outline:none;
+}
+
+.input:focus{
+  border-color:#b7ff3c;
+}
+
+.option-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:11px;
+  margin-top:20px;
+}
+
+.option{
+  border:1px solid #303030;
+  background:#141414;
+  color:#fff;
+  padding:18px 13px;
+  border-radius:16px;
+  text-align:left;
+  min-height:75px;
+}
+
+.option strong{
+  display:block;
+  font-size:15px;
+}
+
+.option small{
+  color:#777;
+  display:block;
+  margin-top:5px;
+}
+
+.option.selected{
+  border-color:#b7ff3c;
+  background:rgba(183,255,60,.09);
+}
+
+.range{
+  width:100%;
+  accent-color:#b7ff3c;
+  margin-top:25px;
+}
+
 /* DASHBOARD */
 
 .greeting{
   font-size:30px;
   font-weight:900;
-  letter-spacing:-1px;
-  margin:10px 0 25px;
+  letter-spacing:-1.5px;
+  margin:8px 0 25px;
 }
 
 .goal{
   background:#141414;
   border:1px solid #292929;
   border-radius:22px;
-  padding:22px;
+  padding:21px;
 }
 
 .goal-top{
@@ -160,70 +284,74 @@ h1 span{
 
 .weight{
   font-size:38px;
-  font-weight:900;
+  font-weight:950;
+  margin-top:5px;
 }
 
-.goal-number{
+.goal-right{
   text-align:right;
-  color:#888;
+  color:#777;
+  font-size:12px;
 }
 
-.goal-number strong{
+.goal-right strong{
   display:block;
-  color:white;
+  color:#fff;
   font-size:20px;
+  margin-top:3px;
 }
 
 .progress-bar{
-  height:10px;
+  height:9px;
   background:#292929;
   border-radius:20px;
-  margin-top:22px;
+  margin-top:20px;
   overflow:hidden;
 }
 
 .progress-fill{
-  width:67%;
   height:100%;
   background:#b7ff3c;
+  transition:.4s;
 }
 
 .progress-info{
   display:flex;
   justify-content:space-between;
   color:#777;
-  font-size:12px;
-  margin-top:9px;
+  font-size:11px;
+  margin-top:8px;
 }
 
 .stats{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:12px;
-  margin-top:12px;
+  gap:11px;
+  margin-top:11px;
 }
 
 .stat{
   background:#141414;
   border:1px solid #292929;
-  border-radius:19px;
-  padding:18px;
+  border-radius:18px;
+  padding:17px;
 }
 
-.icon{
-  font-size:25px;
+.stat-icon{
+  font-size:22px;
 }
 
 .stat-label{
   color:#777;
-  font-size:11px;
+  font-size:10px;
   text-transform:uppercase;
-  margin-top:12px;
+  letter-spacing:.8px;
+  margin-top:10px;
 }
 
 .stat-value{
-  font-size:18px;
-  font-weight:800;
+  font-size:17px;
+  font-weight:850;
   margin-top:4px;
 }
 
@@ -231,134 +359,221 @@ h1 span{
 
 .section-title{
   font-size:32px;
-  font-weight:900;
-  letter-spacing:-1.5px;
-  margin:15px 0 8px;
+  font-weight:950;
+  letter-spacing:-1.8px;
 }
 
-.section-subtitle{
+.section-sub{
   color:#777;
-  margin-bottom:25px;
+  margin-top:7px;
+  line-height:1.45;
 }
 
-.workout{
+.workout-card{
   background:#141414;
   border:1px solid #292929;
   border-radius:20px;
-  padding:20px;
-  margin-bottom:12px;
+  padding:19px;
+  margin-top:13px;
 }
 
-.workout h3{
-  font-size:20px;
+.workout-card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
 }
 
-.workout p{
+.workout-card h3{
+  font-size:19px;
+}
+
+.workout-card p{
   color:#777;
+  font-size:13px;
   margin-top:6px;
 }
 
-.workout button{
-  width:100%;
-  margin-top:15px;
-  padding:13px;
-  border-radius:12px;
-  border:1px solid #333;
-  background:#1c1c1c;
-  color:white;
+.badge{
+  color:#b7ff3c;
+  background:rgba(183,255,60,.08);
+  padding:6px 8px;
+  border-radius:8px;
+  font-size:10px;
   font-weight:800;
+}
+
+/* ACTIVE WORKOUT */
+
+.exercise-number{
+  color:#b7ff3c;
+  font-size:11px;
+  font-weight:900;
+  letter-spacing:1px;
+}
+
+.exercise-name{
+  font-size:38px;
+  line-height:.95;
+  font-weight:950;
+  letter-spacing:-2px;
+  margin-top:10px;
+}
+
+.exercise-meta{
+  color:#777;
+  margin-top:10px;
+}
+
+.sets{
+  margin-top:25px;
+}
+
+.set-row{
+  display:grid;
+  grid-template-columns:42px 1fr 1fr 48px;
+  gap:7px;
+  align-items:center;
+  padding:10px 0;
+  border-bottom:1px solid #242424;
+}
+
+.set-row span{
+  color:#777;
+  font-size:12px;
+}
+
+.set-input{
+  width:100%;
+  background:#1b1b1b;
+  border:1px solid #303030;
+  color:#fff;
+  border-radius:9px;
+  padding:10px 5px;
+  text-align:center;
+}
+
+.set-check{
+  width:38px;
+  height:38px;
+  border-radius:10px;
+  border:1px solid #333;
+  background:#1b1b1b;
+  color:#777;
+}
+
+.set-check.done{
+  background:#b7ff3c;
+  color:#090909;
+  border-color:#b7ff3c;
 }
 
 /* PROGRESS */
 
-.big-progress{
+.progress-big{
   text-align:center;
-  padding:30px 10px;
+  padding:25px;
 }
 
 .percent{
-  font-size:75px;
-  font-weight:900;
+  font-size:70px;
+  line-height:1;
+  font-weight:950;
   color:#b7ff3c;
-  letter-spacing:-5px;
+  letter-spacing:-4px;
+  margin-top:8px;
 }
 
-.chart{
-  height:170px;
-  margin-top:20px;
-  border-bottom:1px solid #333;
+.history-row{
   display:flex;
-  align-items:flex-end;
-  gap:8px;
-  padding:0 10px;
+  justify-content:space-between;
+  padding:16px 0;
+  border-bottom:1px solid #252525;
 }
 
-.bar{
-  flex:1;
-  background:#b7ff3c;
-  border-radius:6px 6px 0 0;
+.history-row:last-child{
+  border-bottom:0;
+}
+
+.history-date{
+  color:#777;
+  font-size:12px;
+}
+
+.history-weight{
+  font-weight:850;
 }
 
 /* PROFILE */
 
-.profile-head{
+.profile{
   text-align:center;
-  padding:25px 0;
+  padding:15px 0 20px;
 }
 
 .big-avatar{
-  width:80px;
-  height:80px;
+  width:78px;
+  height:78px;
   border-radius:50%;
   background:#b7ff3c;
   color:#090909;
   display:flex;
   align-items:center;
   justify-content:center;
-  font-size:30px;
-  font-weight:900;
+  font-size:28px;
+  font-weight:950;
   margin:auto;
 }
 
-.profile-head h2{
-  margin-top:15px;
+.profile h2{
+  margin-top:13px;
+  font-size:24px;
+}
+
+.profile p{
+  color:#777;
+  margin-top:4px;
 }
 
 .setting{
   display:flex;
   justify-content:space-between;
-  padding:19px 0;
+  padding:17px 0;
   border-bottom:1px solid #252525;
+  font-size:14px;
+}
+
+.setting:last-child{
+  border-bottom:0;
 }
 
 .setting span:last-child{
   color:#777;
 }
 
-/* NAVIGATION */
+/* NAV */
 
 .nav{
   position:fixed;
   bottom:0;
   left:0;
   right:0;
-  max-width:600px;
+  max-width:620px;
   margin:auto;
-  background:rgba(18,18,18,.96);
+  background:rgba(18,18,18,.97);
   border-top:1px solid #292929;
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  padding:9px 5px calc(9px + env(safe-area-inset-bottom));
-  backdrop-filter:blur(15px);
+  padding:8px 5px calc(8px + env(safe-area-inset-bottom));
+  backdrop-filter:blur(18px);
+  z-index:20;
 }
 
 .nav button{
-  background:none;
   border:0;
-  color:#777;
-  font-size:11px;
-  font-weight:700;
-  padding:5px;
+  background:none;
+  color:#666;
+  font-size:10px;
+  font-weight:800;
 }
 
 .nav button.active{
@@ -371,72 +586,312 @@ h1 span{
   margin-bottom:3px;
 }
 
+/* HIDE NAV */
+
+body.onboarding .nav,
+body.active-workout .nav{
+  display:none;
+}
+
+@media(max-width:380px){
+  .title{
+    font-size:38px;
+  }
+
+  .question{
+    font-size:29px;
+  }
+}
 </style>
 </head>
 
-<body>
+<body class="onboarding">
 
 <div class="app">
 
 <header class="header">
-
-<div class="logo">
-BODY<span>UP</span>
-</div>
-
-<div class="avatar">M</div>
-
+  <div class="logo">BODY<span>UP</span></div>
+  <div class="avatar" id="headerAvatar">?</div>
 </header>
 
 
-<!-- HOME -->
+<!-- ================= ONBOARDING ================= -->
 
-<section id="home" class="screen active">
+<section id="onboarding" class="screen active">
 
-<div class="hero">
-
-<div class="eyebrow">
-YOUR FITNESS JOURNEY
+<div class="progress-top">
+  <span>BUILD YOUR PLAN</span>
+  <span id="stepText">1 / 7</span>
 </div>
 
-<h1>
-Your body.<br>
-Your <span>progress.</span>
-</h1>
+<div class="onboarding-progress">
+  <div class="onboarding-fill" id="onboardingFill"></div>
+</div>
 
-<p class="subtitle">
-Track your workouts, monitor your body and build better habits.
+
+<!-- STEP 1 -->
+
+<div class="onboarding-step" id="step1">
+
+<div class="eyebrow">WELCOME TO BODYUP</div>
+
+<div class="question">
+What should we<br>call you?
+</div>
+
+<p class="question-sub">
+Your journey starts with your name.
 </p>
 
-<button class="primary" onclick="openScreen('dashboard')">
-ENTER BODYUP →
+<div class="form">
+<input
+  class="input"
+  id="nameInput"
+  type="text"
+  placeholder="Your first name"
+  autocomplete="given-name"
+>
+</div>
+
+<button class="primary" onclick="nextStep()">
+CONTINUE →
 </button>
 
 </div>
 
-<div class="card">
 
-<div class="card-title">Today's goal</div>
+<!-- STEP 2 -->
 
-<div class="card-value">
-Complete your workout
+<div class="onboarding-step" id="step2" style="display:none">
+
+<div class="eyebrow">YOUR GOAL</div>
+
+<div class="question">
+What do you want<br>to achieve?
 </div>
 
-<p class="muted">
-Stay consistent. One day at a time.
+<p class="question-sub">
+Choose the result that matters most to you.
 </p>
+
+<div class="option-grid">
+
+<button class="option" data-group="goal" data-value="lose" onclick="selectOption(this)">
+<strong>🔥 Lose fat</strong>
+<small>Reduce body fat</small>
+</button>
+
+<button class="option" data-group="goal" data-value="muscle" onclick="selectOption(this)">
+<strong>💪 Build muscle</strong>
+<small>Gain size & strength</small>
+</button>
+
+<button class="option" data-group="goal" data-value="recomp" onclick="selectOption(this)">
+<strong>⚡ Recomposition</strong>
+<small>Build muscle & lose fat</small>
+</button>
+
+<button class="option" data-group="goal" data-value="maintain" onclick="selectOption(this)">
+<strong>🎯 Maintain</strong>
+<small>Stay consistent</small>
+</button>
+
+</div>
+
+<button class="primary" onclick="nextStep()">
+CONTINUE →
+</button>
+
+</div>
+
+
+<!-- STEP 3 -->
+
+<div class="onboarding-step" id="step3" style="display:none">
+
+<div class="eyebrow">EXPERIENCE</div>
+
+<div class="question">
+What's your<br>training level?
+</div>
+
+<div class="option-grid">
+
+<button class="option" data-group="level" data-value="beginner" onclick="selectOption(this)">
+<strong>🌱 Beginner</strong>
+<small>New to training</small>
+</button>
+
+<button class="option" data-group="level" data-value="intermediate" onclick="selectOption(this)">
+<strong>⚡ Intermediate</strong>
+<small>Regular training</small>
+</button>
+
+<button class="option" data-group="level" data-value="advanced" onclick="selectOption(this)">
+<strong>🏆 Advanced</strong>
+<small>Experienced</small>
+</button>
+
+</div>
+
+<button class="primary" onclick="nextStep()">
+CONTINUE →
+</button>
+
+</div>
+
+
+<!-- STEP 4 -->
+
+<div class="onboarding-step" id="step4" style="display:none">
+
+<div class="eyebrow">TRAINING FREQUENCY</div>
+
+<div class="question">
+How many days<br>can you train?
+</div>
+
+<div class="option-grid">
+
+<button class="option" data-group="days" data-value="2" onclick="selectOption(this)">
+<strong>2 days</strong>
+<small>Easy to maintain</small>
+</button>
+
+<button class="option" data-group="days" data-value="3" onclick="selectOption(this)">
+<strong>3 days</strong>
+<small>Balanced</small>
+</button>
+
+<button class="option" data-group="days" data-value="4" onclick="selectOption(this)">
+<strong>4 days</strong>
+<small>Great progress</small>
+</button>
+
+<button class="option" data-group="days" data-value="5" onclick="selectOption(this)">
+<strong>5 days</strong>
+<small>High frequency</small>
+</button>
+
+</div>
+
+<button class="primary" onclick="nextStep()">
+CONTINUE →
+</button>
+
+</div>
+
+
+<!-- STEP 5 -->
+
+<div class="onboarding-step" id="step5" style="display:none">
+
+<div class="eyebrow">TRAINING STYLE</div>
+
+<div class="question">
+Where do you<br>train?
+</div>
+
+<div class="option-grid">
+
+<button class="option" data-group="place" data-value="gym" onclick="selectOption(this)">
+<strong>🏋️ Gym</strong>
+<small>Full equipment</small>
+</button>
+
+<button class="option" data-group="place" data-value="home" onclick="selectOption(this)">
+<strong>🏠 Home</strong>
+<small>Home equipment</small>
+</button>
+
+<button class="option" data-group="place" data-value="both" onclick="selectOption(this)">
+<strong>🔄 Both</strong>
+<small>Gym & home</small>
+</button>
+
+</div>
+
+<button class="primary" onclick="nextStep()">
+CONTINUE →
+</button>
+
+</div>
+
+
+<!-- STEP 6 -->
+
+<div class="onboarding-step" id="step6" style="display:none">
+
+<div class="eyebrow">YOUR BODY</div>
+
+<div class="question">
+What's your<br>current weight?
+</div>
+
+<p class="question-sub">
+We'll use this to track your progress.
+</p>
+
+<div class="form">
+
+<input
+  class="input"
+  id="weightInput"
+  type="number"
+  inputmode="decimal"
+  placeholder="Weight in kg"
+>
+
+</div>
+
+<button class="primary" onclick="nextStep()">
+CONTINUE →
+</button>
+
+</div>
+
+
+<!-- STEP 7 -->
+
+<div class="onboarding-step" id="step7" style="display:none">
+
+<div class="eyebrow">YOUR TARGET</div>
+
+<div class="question">
+What's your<br>goal weight?
+</div>
+
+<p class="question-sub">
+You can change this later.
+</p>
+
+<div class="form">
+
+<input
+  class="input"
+  id="targetInput"
+  type="number"
+  inputmode="decimal"
+  placeholder="Goal weight in kg"
+>
+
+</div>
+
+<button class="primary" onclick="finishOnboarding()">
+BUILD MY BODYUP →
+</button>
 
 </div>
 
 </section>
 
 
-<!-- DASHBOARD -->
+<!-- ================= DASHBOARD ================= -->
 
 <section id="dashboard" class="screen">
 
 <div class="greeting">
-Good evening 👋
+Good to see you, <span id="dashName">there</span> 👋
 </div>
 
 <div class="goal">
@@ -444,24 +899,24 @@ Good evening 👋
 <div class="goal-top">
 
 <div>
-<div class="card-title">Current weight</div>
-<div class="weight">95.0 kg</div>
+<div class="card-label">Current weight</div>
+<div class="weight" id="currentWeight">-- kg</div>
 </div>
 
-<div class="goal-number">
+<div class="goal-right">
 Goal
-<strong>80 kg</strong>
+<strong id="goalWeight">-- kg</strong>
 </div>
 
 </div>
 
 <div class="progress-bar">
-<div class="progress-fill"></div>
+<div class="progress-fill" id="goalProgress"></div>
 </div>
 
 <div class="progress-info">
-<span>15 kg to go</span>
-<span>67%</span>
+<span id="remainingWeight">Set your goal</span>
+<span id="progressPercent">0%</span>
 </div>
 
 </div>
@@ -470,90 +925,85 @@ Goal
 <div class="stats">
 
 <div class="stat">
-<div class="icon">🏋️</div>
-<div class="stat-label">Workout</div>
-<div class="stat-value">1 completed</div>
+<div class="stat-icon">🏋️</div>
+<div class="stat-label">Workouts</div>
+<div class="stat-value" id="workoutCount">0</div>
 </div>
 
 <div class="stat">
-<div class="icon">🔥</div>
+<div class="stat-icon">🔥</div>
 <div class="stat-label">Streak</div>
-<div class="stat-value">7 days</div>
+<div class="stat-value" id="streak">0 days</div>
 </div>
 
 <div class="stat">
-<div class="icon">💧</div>
-<div class="stat-label">Water</div>
-<div class="stat-value">2.1 / 3 L</div>
+<div class="stat-icon">🎯</div>
+<div class="stat-label">Goal</div>
+<div class="stat-value" id="goalText">--</div>
 </div>
 
 <div class="stat">
-<div class="icon">🚶</div>
-<div class="stat-label">Steps</div>
-<div class="stat-value">7,842</div>
+<div class="stat-icon">⚡</div>
+<div class="stat-label">Level</div>
+<div class="stat-value" id="levelText">--</div>
 </div>
 
 </div>
 
-<button class="primary" onclick="openScreen('workout')">
-START WORKOUT →
+<button class="primary" onclick="openScreen('workout',this)">
+START TODAY'S WORKOUT →
 </button>
 
 </section>
 
 
-<!-- WORKOUT -->
+<!-- ================= WORKOUT ================= -->
 
 <section id="workout" class="screen">
 
 <div class="section-title">
-Workout
+Your Plan
 </div>
 
-<p class="section-subtitle">
-Choose your training for today.
+<p class="section-sub" id="planDescription">
+Your personalized training plan.
 </p>
 
-<div class="workout">
-
-<h3>💪 Full Body</h3>
-
-<p>Chest · Back · Shoulders · Arms · Legs</p>
-
-<button onclick="startWorkout()">
-START WORKOUT
-</button>
-
-</div>
-
-<div class="workout">
-
-<h3>🔥 Upper Body</h3>
-
-<p>Chest · Back · Shoulders · Arms</p>
-
-<button onclick="startWorkout()">
-START WORKOUT
-</button>
-
-</div>
-
-<div class="workout">
-
-<h3>🦵 Lower Body</h3>
-
-<p>Legs · Glutes · Core</p>
-
-<button onclick="startWorkout()">
-START WORKOUT
-</button>
-
-</div>
+<div id="workoutList"></div>
 
 </section>
 
 
-<!-- PROGRESS -->
+<!-- ================= ACTIVE WORKOUT ================= -->
+
+<section id="activeWorkout" class="screen">
+
+<div class="exercise-number" id="exerciseNumber">
+EXERCISE 1
+</div>
+
+<div class="exercise-name" id="exerciseName">
+Exercise
+</div>
+
+<div class="exercise-meta" id="exerciseMeta">
+3 sets × 10 reps
+</div>
+
+<div class="sets" id="setsContainer"></div>
+
+<button class="primary" onclick="nextExercise()">
+COMPLETE EXERCISE →
+</button>
+
+<button class="secondary" onclick="finishWorkout()">
+FINISH WORKOUT
+</button>
+
+</section>
+
+
+<!-- ================= PROGRESS ================= -->
 
 <section id="progress" class="screen">
 
@@ -561,41 +1011,34 @@ START WORKOUT
 Your Progress
 </div>
 
-<p class="section-subtitle">
-See how far you've come.
+<p class="section-sub">
+Small improvements become big changes.
 </p>
 
-<div class="card big-progress">
+<div class="card progress-big">
 
-<div class="card-title">
-Goal progress
+<div class="card-label">Goal progress</div>
+
+<div class="percent" id="bigPercent">
+0%
 </div>
 
-<div class="percent">
-67%
+<div class="muted" id="bigRemaining">
+Complete your profile
 </div>
-
-<p class="muted">
-15 kg remaining
-</p>
 
 </div>
 
 <div class="card">
 
-<div class="card-title">
-Weight history
+<div class="card-label">
+Workout history
 </div>
 
-<div class="chart">
-
-<div class="bar" style="height:90%"></div>
-<div class="bar" style="height:82%"></div>
-<div class="bar" style="height:75%"></div>
-<div class="bar" style="height:67%"></div>
-<div class="bar" style="height:61%"></div>
-<div class="bar" style="height:55%"></div>
-
+<div id="history">
+<p class="muted" style="margin-top:15px">
+No workouts completed yet.
+</p>
 </div>
 
 </div>
@@ -603,71 +1046,88 @@ Weight history
 </section>
 
 
-<!-- PROFILE -->
+<!-- ================= PROFILE ================= -->
 
 <section id="profile" class="screen">
 
-<div class="profile-head">
+<div class="profile">
 
-<div class="big-avatar">M</div>
+<div class="big-avatar" id="profileAvatar">
+?
+</div>
 
-<h2>My Profile</h2>
+<h2 id="profileName">
+Your Profile
+</h2>
 
-<p class="muted">
-BODYUP member
-</p>
+<p>BODYUP member</p>
 
 </div>
 
 <div class="card">
 
 <div class="setting">
-<span>Weight</span>
-<span>95 kg</span>
-</div>
-
-<div class="setting">
 <span>Goal</span>
-<span>80 kg</span>
+<span id="profileGoal">--</span>
 </div>
 
 <div class="setting">
-<span>Units</span>
-<span>Metric</span>
+<span>Level</span>
+<span id="profileLevel">--</span>
 </div>
 
 <div class="setting">
-<span>Language</span>
-<span>🇮🇹 Italiano</span>
+<span>Training days</span>
+<span id="profileDays">--</span>
+</div>
+
+<div class="setting">
+<span>Location</span>
+<span id="profilePlace">--</span>
+</div>
+
+<div class="setting">
+<span>Weight</span>
+<span id="profileWeight">--</span>
+</div>
+
+<div class="setting">
+<span>Goal weight</span>
+<span id="profileTarget">--</span>
 </div>
 
 </div>
+
+<button class="secondary" onclick="resetProfile()">
+RESET PROFILE
+</button>
 
 </section>
 
+
 </div>
 
 
-<!-- NAVIGATION -->
+<!-- ================= NAVIGATION ================= -->
 
 <nav class="nav">
 
-<button class="active" onclick="openScreen('dashboard',this)">
+<button id="navDashboard" class="active" onclick="openScreen('dashboard',this)">
 <span class="nav-icon">🏠</span>
 Home
 </button>
 
-<button onclick="openScreen('workout',this)">
+<button id="navWorkout" onclick="openScreen('workout',this)">
 <span class="nav-icon">🏋️</span>
 Workout
 </button>
 
-<button onclick="openScreen('progress',this)">
+<button id="navProgress" onclick="openScreen('progress',this)">
 <span class="nav-icon">📊</span>
 Progress
 </button>
 
-<button onclick="openScreen('profile',this)">
+<button id="navProfile" onclick="openScreen('profile',this)">
 <span class="nav-icon">👤</span>
 Profile
 </button>
@@ -677,43 +1137,797 @@ Profile
 
 <script>
 
-function openScreen(screen,button){
+/* ================= DATA ================= */
 
-document.querySelectorAll('.screen')
-.forEach(function(item){
-item.classList.remove('active');
+let user = JSON.parse(localStorage.getItem("bodyupUser")) || null;
+
+let workouts = JSON.parse(localStorage.getItem("bodyupWorkouts")) || [];
+
+let selected = {};
+
+let currentStep = 1;
+
+let currentExercise = 0;
+
+let activePlan = [];
+
+
+/* ================= EXERCISE DATABASE ================= */
+
+const exercises = {
+
+gym: {
+
+fullbody:[
+["Barbell Squat",3,8],
+["Bench Press",3,8],
+["Lat Pulldown",3,10],
+["Dumbbell Shoulder Press",3,10],
+["Cable Curl",3,12],
+["Triceps Pushdown",3,12]
+],
+
+upper:[
+["Bench Press",3,8],
+["Lat Pulldown",3,10],
+["Seated Row",3,10],
+["Shoulder Press",3,10],
+["Dumbbell Curl",3,12],
+["Triceps Pushdown",3,12]
+],
+
+lower:[
+["Barbell Squat",3,8],
+["Romanian Deadlift",3,10],
+["Leg Press",3,10],
+["Leg Curl",3,12],
+["Calf Raise",3,15]
+]
+
+},
+
+home:{
+
+fullbody:[
+["Push Ups",3,12],
+["Bodyweight Squat",3,15],
+["Dumbbell Row",3,10],
+["Dumbbell Shoulder Press",3,10],
+["Dumbbell Curl",3,12],
+["Overhead Triceps Extension",3,12]
+],
+
+upper:[
+["Push Ups",3,12],
+["Dumbbell Row",3,10],
+["Dumbbell Shoulder Press",3,10],
+["Dumbbell Curl",3,12],
+["Overhead Triceps Extension",3,12]
+],
+
+lower:[
+["Bodyweight Squat",3,15],
+["Dumbbell Romanian Deadlift",3,10],
+["Reverse Lunges",3,10],
+["Glute Bridge",3,15],
+["Calf Raise",3,20]
+]
+
+}
+
+};
+
+
+/* ================= ONBOARDING ================= */
+
+function selectOption(button){
+
+const group = button.dataset.group;
+
+document
+.querySelectorAll(`[data-group="${group}"]`)
+.forEach(el => el.classList.remove("selected"));
+
+button.classList.add("selected");
+
+selected[group] = button.dataset.value;
+
+}
+
+
+function nextStep(){
+
+if(currentStep === 1){
+
+const name =
+document.getElementById("nameInput").value.trim();
+
+if(!name){
+alert("Enter your name first.");
+return;
+}
+
+}
+
+if(currentStep === 2 && !selected.goal){
+alert("Choose your goal.");
+return;
+}
+
+if(currentStep === 3 && !selected.level){
+alert("Choose your level.");
+return;
+}
+
+if(currentStep === 4 && !selected.days){
+alert("Choose how many days you can train.");
+return;
+}
+
+if(currentStep === 5 && !selected.place){
+alert("Choose where you train.");
+return;
+}
+
+if(currentStep === 6){
+
+const weight =
+parseFloat(document.getElementById("weightInput").value);
+
+if(!weight || weight <= 0){
+alert("Enter your current weight.");
+return;
+}
+
+}
+
+document
+.getElementById("step"+currentStep)
+.style.display="none";
+
+currentStep++;
+
+document
+.getElementById("step"+currentStep)
+.style.display="block";
+
+document.getElementById("stepText").textContent =
+currentStep+" / 7";
+
+document.getElementById("onboardingFill").style.width =
+(currentStep/7*100)+"%";
+
+}
+
+
+function finishOnboarding(){
+
+const weight =
+parseFloat(document.getElementById("weightInput").value);
+
+const target =
+parseFloat(document.getElementById("targetInput").value);
+
+if(!target || target <= 0){
+alert("Enter your goal weight.");
+return;
+}
+
+user = {
+
+name:document.getElementById("nameInput").value.trim(),
+
+goal:selected.goal,
+
+level:selected.level,
+
+days:parseInt(selected.days),
+
+place:selected.place,
+
+weight:weight,
+
+target:target,
+
+created:new Date().toISOString()
+
+};
+
+localStorage.setItem(
+"bodyupUser",
+JSON.stringify(user)
+);
+
+generatePlan();
+
+document.body.classList.remove("onboarding");
+
+openScreen("dashboard");
+
+updateUI();
+
+}
+
+
+/* ================= PLAN GENERATOR ================= */
+
+function generatePlan(){
+
+const location =
+user.place === "home" ? "home" : "gym";
+
+const database =
+exercises[location];
+
+let templates=[];
+
+if(user.days === 2){
+
+templates=["fullbody","fullbody"];
+
+}else if(user.days === 3){
+
+templates=["fullbody","upper","lower"];
+
+}else if(user.days === 4){
+
+templates=["upper","lower","upper","lower"];
+
+}else{
+
+templates=["upper","lower","upper","lower","fullbody"];
+
+}
+
+activePlan = templates.map((type,index)=>({
+
+day:index+1,
+
+type:type,
+
+name:
+type==="fullbody"
+? "Full Body"
+: type==="upper"
+? "Upper Body"
+: "Lower Body",
+
+exercises:database[type]
+
+}));
+
+localStorage.setItem(
+"bodyupPlan",
+JSON.stringify(activePlan)
+);
+
+renderPlan();
+
+}
+
+
+function renderPlan(){
+
+const list =
+document.getElementById("workoutList");
+
+list.innerHTML="";
+
+document.getElementById("planDescription").textContent =
+user.days+" days per week · "+
+(user.place==="home" ? "Home" : "Gym")+" · "+
+formatLevel(user.level);
+
+activePlan.forEach((workout,index)=>{
+
+const card=document.createElement("div");
+
+card.className="workout-card";
+
+card.innerHTML=`
+
+<div class="workout-card-top">
+
+<div>
+<h3>Day ${index+1} · ${workout.name}</h3>
+<p>${workout.exercises.length} exercises</p>
+</div>
+
+<div class="badge">
+${index===0 ? "TODAY" : "PLAN"}
+</div>
+
+</div>
+
+<button class="primary"
+onclick="startPlanWorkout(${index})">
+START WORKOUT
+</button>
+
+`;
+
+list.appendChild(card);
+
 });
 
-document.getElementById(screen)
-.classList.add('active');
+}
+
+
+function formatLevel(level){
+
+if(level==="beginner") return "Beginner";
+if(level==="intermediate") return "Intermediate";
+if(level==="advanced") return "Advanced";
+
+return level;
+
+}
+
+
+/* ================= ACTIVE WORKOUT ================= */
+
+function startPlanWorkout(index){
+
+activePlan =
+JSON.parse(localStorage.getItem("bodyupPlan")) || activePlan;
+
+currentExercise=0;
+
+window.currentWorkoutIndex=index;
+
+document.body.classList.add("active-workout");
+
+openScreen("activeWorkout");
+
+renderExercise();
+
+}
+
+
+function renderExercise(){
+
+const workout =
+activePlan[window.currentWorkoutIndex];
+
+const exercise =
+workout.exercises[currentExercise];
+
+document.getElementById("exerciseNumber").textContent =
+"EXERCISE "+
+(currentExercise+1)+
+" / "+
+workout.exercises.length;
+
+document.getElementById("exerciseName").textContent =
+exercise[0];
+
+document.getElementById("exerciseMeta").textContent =
+exercise[1]+" sets × "+
+exercise[2]+" reps";
+
+const container =
+document.getElementById("setsContainer");
+
+container.innerHTML="";
+
+for(let i=1;i<=exercise[1];i++){
+
+const row=document.createElement("div");
+
+row.className="set-row";
+
+row.innerHTML=`
+
+<span>SET ${i}</span>
+
+<input
+class="set-input"
+type="number"
+inputmode="decimal"
+placeholder="kg"
+>
+
+<input
+class="set-input"
+type="number"
+inputmode="numeric"
+value="${exercise[2]}"
+>
+
+<button class="set-check"
+onclick="toggleSet(this)">
+✓
+</button>
+
+`;
+
+container.appendChild(row);
+
+}
+
+}
+
+
+function toggleSet(button){
+
+button.classList.toggle("done");
+
+}
+
+
+function nextExercise(){
+
+const workout =
+activePlan[window.currentWorkoutIndex];
+
+if(currentExercise <
+workout.exercises.length-1){
+
+currentExercise++;
+
+renderExercise();
+
+window.scrollTo(0,0);
+
+}else{
+
+finishWorkout();
+
+}
+
+}
+
+
+function finishWorkout(){
+
+const workout =
+activePlan[window.currentWorkoutIndex];
+
+workouts.unshift({
+
+date:new Date().toISOString(),
+
+name:workout.name,
+
+day:workout.day
+
+});
+
+localStorage.setItem(
+"bodyupWorkouts",
+JSON.stringify(workouts)
+);
+
+document.body.classList.remove("active-workout");
+
+alert(
+"Workout completed! 🔥\n\n"+
+"Great work, "+user.name+"."
+);
+
+openScreen("progress");
+
+updateUI();
+
+}
+
+
+/* ================= NAVIGATION ================= */
+
+function openScreen(screen,button){
+
+document
+.querySelectorAll(".screen")
+.forEach(el=>{
+el.classList.remove("active");
+});
+
+document
+.getElementById(screen)
+.classList.add("active");
 
 if(button){
 
-document.querySelectorAll('.nav button')
-.forEach(function(item){
-item.classList.remove('active');
+document
+.querySelectorAll(".nav button")
+.forEach(el=>{
+el.classList.remove("active");
 });
 
-button.classList.add('active');
+button.classList.add("active");
 
 }
 
 window.scrollTo({
 top:0,
-behavior:'smooth'
+behavior:"smooth"
 });
 
 }
 
 
-function startWorkout(){
+/* ================= UI ================= */
 
-alert(
-"Workout started! 💪\n\n" +
-"The exercise tracker will be added next."
-);
+function updateUI(){
+
+if(!user) return;
+
+const first =
+user.name.charAt(0).toUpperCase();
+
+document.getElementById("headerAvatar").textContent=first;
+
+document.getElementById("profileAvatar").textContent=first;
+
+document.getElementById("dashName").textContent=user.name;
+
+document.getElementById("profileName").textContent=user.name;
+
+document.getElementById("currentWeight").textContent=
+user.weight+" kg";
+
+document.getElementById("goalWeight").textContent=
+user.target+" kg";
+
+document.getElementById("profileWeight").textContent=
+user.weight+" kg";
+
+document.getElementById("profileTarget").textContent=
+user.target+" kg";
+
+document.getElementById("profileGoal").textContent=
+formatGoal(user.goal);
+
+document.getElementById("goalText").textContent=
+formatGoal(user.goal);
+
+document.getElementById("profileLevel").textContent=
+formatLevel(user.level);
+
+document.getElementById("levelText").textContent=
+formatLevel(user.level);
+
+document.getElementById("profileDays").textContent=
+user.days+" / week";
+
+document.getElementById("profilePlace").textContent=
+user.place==="home" ? "Home" : "Gym";
+
+document.getElementById("workoutCount").textContent=
+workouts.length;
+
+document.getElementById("streak").textContent=
+calculateStreak()+" days";
+
+updateProgress();
+
+renderHistory();
 
 }
+
+
+function formatGoal(goal){
+
+if(goal==="lose") return "Lose fat";
+if(goal==="muscle") return "Build muscle";
+if(goal==="recomp") return "Recomposition";
+if(goal==="maintain") return "Maintain";
+
+return "--";
+
+}
+
+
+function updateProgress(){
+
+let percentage=0;
+
+if(user.weight !== user.target){
+
+if(user.goal==="lose"){
+
+percentage =
+((user.weight-user.target) /
+Math.abs(user.weight-user.target))*100;
+
+}else if(user.goal==="muscle"){
+
+percentage=25;
+
+}else{
+
+percentage=25;
+
+}
+
+}
+
+percentage=Math.max(0,Math.min(100,percentage));
+
+document.getElementById("goalProgress").style.width=
+percentage+"%";
+
+document.getElementById("progressPercent").textContent=
+Math.round(percentage)+"%";
+
+document.getElementById("bigPercent").textContent=
+Math.round(percentage)+"%";
+
+if(user.goal==="lose"){
+
+const remaining=Math.abs(user.weight-user.target);
+
+document.getElementById("remainingWeight").textContent=
+remaining.toFixed(1)+" kg to go";
+
+document.getElementById("bigRemaining").textContent=
+remaining.toFixed(1)+" kg remaining";
+
+}else{
+
+document.getElementById("remainingWeight").textContent=
+"Keep progressing";
+
+document.getElementById("bigRemaining").textContent=
+"Stay consistent";
+
+}
+
+}
+
+
+/* ================= HISTORY ================= */
+
+function renderHistory(){
+
+const container=
+document.getElementById("history");
+
+if(!workouts.length){
+
+container.innerHTML=
+`<p class="muted" style="margin-top:15px">
+No workouts completed yet.
+</p>`;
+
+return;
+
+}
+
+container.innerHTML="";
+
+workouts.slice(0,10).forEach(workout=>{
+
+const date=
+new Date(workout.date);
+
+const row=
+document.createElement("div");
+
+row.className="history-row";
+
+row.innerHTML=`
+
+<div>
+<strong>${workout.name}</strong>
+<div class="history-date">
+${date.toLocaleDateString()}
+</div>
+</div>
+
+<div class="history-weight">
+✓
+</div>
+
+`;
+
+container.appendChild(row);
+
+});
+
+}
+
+
+/* ================= STREAK ================= */
+
+function calculateStreak(){
+
+if(!workouts.length) return 0;
+
+const dates =
+workouts.map(w=>
+new Date(w.date).toDateString()
+);
+
+const unique =
+[...new Set(dates)];
+
+let streak=0;
+
+let current=
+new Date();
+
+for(let i=0;i<unique.length;i++){
+
+const expected=
+new Date();
+
+expected.setDate(
+current.getDate()-i
+);
+
+if(unique.includes(
+expected.toDateString()
+)){
+
+streak++;
+
+}else{
+
+break;
+
+}
+
+}
+
+return streak;
+
+}
+
+
+/* ================= RESET ================= */
+
+function resetProfile(){
+
+const confirmed=
+confirm(
+"Reset your BODYUP profile?\n\n"+
+"Your local data will be deleted."
+);
+
+if(!confirmed) return;
+
+localStorage.removeItem("bodyupUser");
+localStorage.removeItem("bodyupPlan");
+localStorage.removeItem("bodyupWorkouts");
+
+location.reload();
+
+}
+
+
+/* ================= STARTUP ================= */
+
+function startup(){
+
+if(user){
+
+activePlan =
+JSON.parse(localStorage.getItem("bodyupPlan")) || [];
+
+if(!activePlan.length){
+
+generatePlan();
+
+}
+
+document.body.classList.remove("onboarding");
+
+updateUI();
+
+openScreen("dashboard");
+
+}else{
+
+document.body.classList.add("onboarding");
+
+openScreen("onboarding");
+
+}
+
+}
+
+startup();
 
 </script>
 
